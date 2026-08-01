@@ -44,7 +44,7 @@ def run_experiment(
     z2=0.02,
     threshold=5.0,
     lr=1e-3,
-    n_epochs=30,
+    n_epochs=10,
     batch_size=100,
     n_train=None,
     seed=0,
